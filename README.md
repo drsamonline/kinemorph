@@ -106,3 +106,11 @@ which also explains the one MPL-2.0 dependency (Mediabunny) and what that requir
 Built on PixiJS, Tone.js, Mediabunny, React, Zustand and Zod. Prior art that shaped the design,
 none of it bundled: GSAP's timeline model, Theatre.js's sequencing ideas, anime.js's SVG morphing,
 and the WebCodecs export recipes now common in browser video tooling.
+
+---
+
+## Support
+
+**Sponsor:** [GitHub Sponsors](https://github.com/sponsors/drsamonline) · [Ko-fi](https://ko-fi.com/matneo) · [PayPal](https://paypal.me/drsohilmomin?locale.x=en_GB&country.x=IN) · [books](https://www.amazon.com/stores/author/B08ZT331LY/allbooks) · UPI `drsohilboi@ybl` — free, offline, no account
+
+Nothing is gated behind it: no accounts, no tracking.
