@@ -1,5 +1,11 @@
 # Kinemorph
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="kinemorph — A browser animation studio for real video: React + TypeScript + PixiJS editor with a GSAP timeline, a Tone.js generative score and WebCodecs MP4 export. The heavy sibling of Kinemotif." width="100%">
+</p>
+<!-- visual:end -->
+
 **The animation studio that exports real video.**
 
 Kinemorph is the heavy sibling of [Kinemotif](https://github.com/drsamonline/kinemotif). Where
