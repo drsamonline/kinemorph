@@ -1,0 +1,61 @@
+{
+  "$comment": "Every binary asset needs an entry. See drsamonline/gate-kit's assets gate.",
+  "assets": [
+    {
+      "path": "apps/studio/public/favicon.svg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or image this project ships"
+    },
+    {
+      "path": "assets/canvas.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or image this project ships"
+    },
+    {
+      "path": "assets/export.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or image this project ships"
+    },
+    {
+      "path": "assets/readme/card.svg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "drawn by forge tools/readme-visuals.py"
+    },
+    {
+      "path": "assets/studio.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or image this project ships"
+    },
+    {
+      "path": "assets/wizard.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or image this project ships"
+    },
+    {
+      "path": "favicon.svg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or image this project ships"
+    },
+    {
+      "path": "studio/favicon.svg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon or image this project ships"
+    }
+  ]
+}
